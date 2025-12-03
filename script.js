@@ -19,18 +19,20 @@ else {
 
 // SOAT_QISMI
 
-let vaqt = +prompt('Soat nechi bo‘ldi?');
+let soat = +prompt('Soat nechi bo‘ldi?');
 
-if (vaqt >= 0 && vaqt <= 11)  {
-    alert(`Hozir ertalabgi soat ${vaqt}`);
+if (soat >= 0 && vaqt <= 11)  {
+    alert(`Hozir ertalabgi soat ${soat}`);
 } 
-else if (vaqt >= 12 && vaqt <= 17) {
-    let yangiVaqt = vaqt - 12;
-    alert(`Hozir abedgi soat ${yangiVaqt}`);
+else if (soat >= 12 && soat <= 17) {
+    let yangiSoat = soat - 12;
+    alert(`Hozir abedgi soat ${yangiSoat}`);
 }
-else if (vaqt >= 18 && vaqt <= 23) {
-    let yangiVaqt = vaqt - 12;
-    alert(`Hozir kechki soat ${yangiVaqt}`);
+else if (soat >= 18 && soat <= 23) {
+    let yangiSoat = soat - 12;
+    alert(`Hozir kechki soat ${yangiSoat}`);
+} else {
+    alert('Dostim soat kiriting degandim, ha mayli!')
 }
  
 
